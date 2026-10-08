@@ -1,6 +1,6 @@
 # Standalone snippet installation
 
-[Deutsch](SNIPPETS-de.md) · [User guide](USER-GUIDE.md)
+[Deutsch](SNIPPETS-de) · [User guide](USER-GUIDE)
 
 The snippet has all version 2.3.0 shortcode features, requires WordPress 6.7 and PHP 7.4, and contains the same shortcode engine as the plugin. It is self-contained. No plugin paths, bundled Library, updater, plugin-row links or translation catalogs are required. The shortcode's German default labels work without a plugin catalog; localized months/durations use WordPress's language resources.
 

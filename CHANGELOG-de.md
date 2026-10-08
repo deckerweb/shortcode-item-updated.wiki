@@ -1,6 +1,6 @@
 # Veröffentlichungshistorie
 
-[English](CHANGELOG.md)
+[English](CHANGELOG)
 
 ### 2.3.0 — 2026-10-08
 

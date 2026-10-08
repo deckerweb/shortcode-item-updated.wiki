@@ -1,6 +1,6 @@
 # Release history
 
-[Deutsch](CHANGELOG-de.md)
+[Deutsch](CHANGELOG-de)
 
 ### 2.3.0 — 2026-10-08
 

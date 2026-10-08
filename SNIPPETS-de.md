@@ -1,6 +1,6 @@
 # Eigenständiges Snippet installieren
 
-[English](SNIPPETS.md) · [Anleitung](USER-GUIDE-de.md)
+[English](SNIPPETS) · [Anleitung](USER-GUIDE-de)
 
 Das Snippet bietet alle Shortcode-Funktionen der Version 2.3.0, benötigt WordPress 6.7 und PHP 7.4 und enthält denselben Funktionskern wie das Plugin. Es ist eigenständig. Plugin-Pfade, mitgelieferte Library, Updater, Plugin-Zeilenlinks oder Übersetzungskataloge werden nicht benötigt. Deutsche Standardbeschriftungen funktionieren ohne Plugin-Sprachkatalog; Monatsnamen und Zeitspannen verwenden die WordPress-Sprachressourcen.
 

@@ -1,6 +1,6 @@
 # Security policy
 
-[Deutsch](SECURITY-de.md)
+[Deutsch](SECURITY-de)
 
 Report a suspected security vulnerability privately through [Security → Report a vulnerability](https://github.com/deckerweb/shortcode-item-updated/security/advisories/new). Include plugin and embedded component versions, WordPress/PHP versions, reproduction steps and impact. Do not include passwords, tokens or customer content. Ordinary support requests belong in Issues.
 

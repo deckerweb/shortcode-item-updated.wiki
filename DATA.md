@@ -1,6 +1,6 @@
 # Data and lifecycle
 
-[Deutsch](DATA-de.md)
+[Deutsch](DATA-de)
 
 The shortcode reads the current site's existing post records, locale, date/time formats and timezone. It stores no settings, user data, content, revisions, dependency lists or scheduled tasks. No external request is needed to render it.
 

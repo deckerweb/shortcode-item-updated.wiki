@@ -1,6 +1,6 @@
 # User guide
 
-[Deutsch](USER-GUIDE-de.md) · [README](Home.md) · [Parameter table](Home.md#shortcode-parameters) · [Snippet installation](SNIPPETS.md)
+[Deutsch](USER-GUIDE-de) · [README](Home) · [Parameter table](Home#shortcode-parameters) · [Snippet installation](SNIPPETS)
 
 ## Start with the source, then choose the display
 
@@ -184,4 +184,4 @@ Trusted filter callbacks must escape any additions appropriately. WordPress's `s
 
 Site activation and network activation are supported. Each site's IDs, locale, formats and timezone remain separate. A `post_ids` list never combines sites. The shortcode owns no persistent settings or scheduled tasks.
 
-The installable plugin bundles shared Library data and a GitHub update cache. Deactivation preserves them. Uninstall clears this host's update cache and delegates Library cleanup: another physically installed host, even inactive, protects shared data. For the last host, temporary data is cleaned and Library settings are retained unless its explicit deletion option is enabled. Installed plugins and content are never removed by this cleanup. See [data inventory](DATA.md).
+The installable plugin bundles shared Library data and a GitHub update cache. Deactivation preserves them. Uninstall clears this host's update cache and delegates Library cleanup: another physically installed host, even inactive, protects shared data. For the last host, temporary data is cleaned and Library settings are retained unless its explicit deletion option is enabled. Installed plugins and content are never removed by this cleanup. See [data inventory](DATA).

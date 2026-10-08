@@ -1,6 +1,6 @@
 # Ausführliche Anleitung
 
-[English](USER-GUIDE.md) · [Readme](Home-de.md) · [Parametertabelle](Home-de.md#shortcode-parameter) · [Snippet-Installation](SNIPPETS-de.md)
+[English](USER-GUIDE) · [Readme](Home-de) · [Parametertabelle](Home-de#shortcode-parameter) · [Snippet-Installation](SNIPPETS-de)
 
 ## Erst die Quelle wählen, dann die Darstellung
 
@@ -186,4 +186,4 @@ Vertrauenswürdige Filter müssen eigene Ergänzungen passend maskieren. Der Wor
 
 Aktivierung je Website und Netzwerkaktivierung werden unterstützt. IDs, Sprache, Formate und Zeitzone bleiben je Website getrennt. `post_ids` verbindet keine Websites. Der Shortcode besitzt keine dauerhaften Einstellungen oder geplanten Aufgaben.
 
-Das installierbare Plugin bringt gemeinsam genutzte Library-Daten und einen GitHub-Updatecache mit. Deaktivierung erhält sie. Deinstallation leert den Cache dieses Hosts und delegiert Library-Cleanup: Ein anderer physisch installierter Host, auch inaktiv, schützt gemeinsame Daten. Beim letzten Host werden temporäre Daten bereinigt; Library-Einstellungen bleiben erhalten, sofern die ausdrückliche Löschoption nicht aktiviert ist. Installierte Plugins und Inhalte werden dabei nie entfernt. Siehe [Dateninventar](DATA-de.md).
+Das installierbare Plugin bringt gemeinsam genutzte Library-Daten und einen GitHub-Updatecache mit. Deaktivierung erhält sie. Deinstallation leert den Cache dieses Hosts und delegiert Library-Cleanup: Ein anderer physisch installierter Host, auch inaktiv, schützt gemeinsame Daten. Beim letzten Host werden temporäre Daten bereinigt; Library-Einstellungen bleiben erhalten, sofern die ausdrückliche Löschoption nicht aktiviert ist. Installierte Plugins und Inhalte werden dabei nie entfernt. Siehe [Dateninventar](DATA-de).

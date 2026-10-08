@@ -1,6 +1,6 @@
 # Sicherheitsrichtlinie
 
-[English](SECURITY.md)
+[English](SECURITY)
 
 Melde vermutete Sicherheitslücken vertraulich über [Security → Report a vulnerability](https://github.com/deckerweb/shortcode-item-updated/security/advisories/new). Nenne Plugin- und Komponentenversion, WordPress/PHP-Version, Schritte zur Reproduktion und Auswirkungen. Keine Passwörter, Tokens oder Kundeninhalte mitsenden. Normale Supportfragen gehören in die Issues.
 

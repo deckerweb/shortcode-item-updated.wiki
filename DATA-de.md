@@ -1,6 +1,6 @@
 # Daten und Lebenszyklus
 
-[English](DATA.md)
+[English](DATA)
 
 Der Shortcode liest vorhandene Beitragsdaten, Sprache, Datums-/Zeitformate und Zeitzone der aktuellen Website. Er speichert keine Einstellungen, Nutzerdaten, Inhalte, Revisionen, Abhängigkeitslisten oder geplanten Aufgaben. Zum Rendern wird keine externe Verbindung benötigt.
 

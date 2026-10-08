@@ -2,7 +2,7 @@
 
 ![Shortcode Item Updated](https://raw.githubusercontent.com/deckerweb/shortcode-item-updated/master/assets/banner-github-en.png)
 
-[Deutsch](Home-de.md) · [User guide](USER-GUIDE.md) · [FAQ by topic](FAQ.md)
+[Deutsch](Home-de) · [User guide](USER-GUIDE) · [FAQ by topic](FAQ)
 
 Display the update date of a selected post, page or custom post type item wherever a WordPress shortcode is rendered. A download page can show the date of its separate download entry; a document overview can show the newest update across several items.
 
@@ -23,9 +23,9 @@ Display the update date of a selected post, page or custom post type item wherev
 
 Download the installable ZIP supplied with version 2.3.0. In **Plugins → Add New → Upload Plugin**, upload it and activate. There are no shortcode settings to configure.
 
-For an update from 2.2.0, back up your site and install the ZIP as a replacement. PHP 8.0 is now required for the plugin. Existing shortcode names, attributes and filters remain; see the [migration notes](USER-GUIDE.md#migration-from-220).
+For an update from 2.2.0, back up your site and install the ZIP as a replacement. PHP 8.0 is now required for the plugin. Existing shortcode names, attributes and filters remain; see the [migration notes](USER-GUIDE#migration-from-220).
 
-For the snippet alternative, use the [manager-specific instructions](SNIPPETS.md). Run the PHP snippet everywhere. Do not activate both distributions.
+For the snippet alternative, use the [manager-specific instructions](SNIPPETS). Run the PHP snippet everywhere. Do not activate both distributions.
 
 ## Examples
 
@@ -117,7 +117,7 @@ Boolean parameters accept `yes` or `no`; the historical German `ja` also enables
 | `output` | html | html returns escaped markup; text returns unwrapped text. Template callers must escape text for its final context. |
 | `display` | absolute | absolute uses the source date/time; relative shows a duration such as 3 days ago. Future timestamps use in 3 days. |
 
-Full combinations, permitted wrappers, cache behavior and PHP/filter examples are in the [user guide](USER-GUIDE.md).
+Full combinations, permitted wrappers, cache behavior and PHP/filter examples are in the [user guide](USER-GUIDE).
 
 ## FAQ
 
@@ -149,7 +149,7 @@ Yes. It has the same shortcode features and supports PHP 7.4. Use one installati
 
 Page caches store rendered output. Relative wording ages, and updating a referenced item may not purge the page displaying it. Purge that page or use your cache's dependency/exclusion features. Absolute output remains the default.
 
-[Full FAQ by topic](FAQ.md).
+[Full FAQ by topic](FAQ).
 
 
 ## Changelog
@@ -205,7 +205,7 @@ Created in 2015 by David Decker to display a download item's update time on a se
 
 ## Issues, security and support
 
-Use [Issues](https://github.com/deckerweb/shortcode-item-updated/issues) for ordinary problems. Report security details privately through the repository's **Security → Report a vulnerability** route; see [security policy](SECURITY.md).
+Use [Issues](https://github.com/deckerweb/shortcode-item-updated/issues) for ordinary problems. Report security details privately through the repository's **Security → Report a vulnerability** route; see [security policy](SECURITY).
 
 Support continued maintenance: [Ko-fi](https://ko-fi.com/deckerweb), [Buy Me a Coffee](https://buymeacoffee.com/daveshine), [PayPal](https://paypal.me/deckerweb).
 
@@ -213,6 +213,6 @@ Support continued maintenance: [Ko-fi](https://ko-fi.com/deckerweb), [Buy Me a C
 
 Copyright © 2015–2026 David Decker – DECKERWEB. GPL-2.0-or-later. Bundled deckerweb Updater 2.1.0 and Library 0.8.1 are by David Decker and use GPL-2.0-or-later. Component sources: [Updater](https://github.com/deckerweb/deckerweb-updater), [Library](https://github.com/deckerweb/deckerweb-plugin-library). The runtime includes local component assets and translation resources. No premium plugin code is included.
 
-The shortcode makes no external requests. The updater contacts GitHub for update metadata and package downloads. The Library's online catalog is optional and initially off; installations and activations require deliberate user actions. There is no telemetry. The snippet makes no external requests. See [data and lifecycle](DATA.md).
+The shortcode makes no external requests. The updater contacts GitHub for update metadata and package downloads. The Library's online catalog is optional and initially off; installations and activations require deliberate user actions. There is no telemetry. The snippet makes no external requests. See [data and lifecycle](DATA).
 
 Artwork uses the approved native vector design. WordPress banners use the same elements as the GitHub banner, cropping only the top and bottom. SVGs contain native shapes, outlined lettering and gradients, with no raster images, filters or external resources. PNGs are rendered directly from the same SVG sources. Montserrat is licensed under the SIL Open Font License 1.1; see the [font license](https://raw.githubusercontent.com/deckerweb/shortcode-item-updated/master/assets/FONT-LICENSE.txt).

@@ -1,6 +1,6 @@
 # Fragen nach Themen
 
-[English](FAQ.md) · [Anleitung](USER-GUIDE-de.md)
+[English](FAQ) · [Anleitung](USER-GUIDE-de)
 
 ## Einstieg
 

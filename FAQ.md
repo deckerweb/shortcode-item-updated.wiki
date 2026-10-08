@@ -1,6 +1,6 @@
 # FAQ by topic
 
-[Deutsch](FAQ-de.md) · [User guide](USER-GUIDE.md)
+[Deutsch](FAQ-de) · [User guide](USER-GUIDE)
 
 ## Getting started
 

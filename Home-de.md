@@ -2,7 +2,7 @@
 
 ![Shortcode Item Updated](https://raw.githubusercontent.com/deckerweb/shortcode-item-updated/master/assets/banner-github-de.png)
 
-[English](Home.md) · [Anleitung](USER-GUIDE-de.md) · [Fragen nach Themen](FAQ-de.md)
+[English](Home) · [Anleitung](USER-GUIDE-de) · [Fragen nach Themen](FAQ-de)
 
 Zeige das Aktualisierungsdatum eines ausgewählten Beitrags, einer Seite oder eines Custom-Post-Type-Eintrags überall dort, wo WordPress-Shortcodes ausgeführt werden. Eine Download-Seite kann den Stand eines separaten Download-Eintrags zeigen; eine Dokumentübersicht den jüngsten Stand mehrerer Inhalte.
 
@@ -23,9 +23,9 @@ Zeige das Aktualisierungsdatum eines ausgewählten Beitrags, einer Seite oder ei
 
 Lade das für Version 2.3.0 bereitgestellte installierbare ZIP herunter. Unter **Plugins → Installieren → Plugin hochladen** hochladen und aktivieren. Für den Shortcode sind keine Einstellungen nötig.
 
-Für ein Update von 2.2.0 sichere Deine Website und installiere das ZIP als Ersatz. Das Plugin benötigt jetzt PHP 8.0. Shortcode-Name, bestehende Parameter und Filter bleiben erhalten; beachte die [Umstellungshinweise](USER-GUIDE-de.md#umstellung-von-220).
+Für ein Update von 2.2.0 sichere Deine Website und installiere das ZIP als Ersatz. Das Plugin benötigt jetzt PHP 8.0. Shortcode-Name, bestehende Parameter und Filter bleiben erhalten; beachte die [Umstellungshinweise](USER-GUIDE-de#umstellung-von-220).
 
-Für die Snippet-Alternative gibt es [Anweisungen je Manager](SNIPPETS-de.md). Das PHP-Snippet überall ausführen lassen. Aktiviere nicht beide Ausgaben gleichzeitig.
+Für die Snippet-Alternative gibt es [Anweisungen je Manager](SNIPPETS-de). Das PHP-Snippet überall ausführen lassen. Aktiviere nicht beide Ausgaben gleichzeitig.
 
 ## Beispiele
 
@@ -117,7 +117,7 @@ Boolesche Parameter akzeptieren `yes` oder `no`; das historische deutsche `ja` s
 | `output` | html | html liefert maskiertes Markup; text liefert Text ohne Hüllelement. In PHP-Templates Text passend zum Zielkontext maskieren. |
 | `display` | absolute | absolute verwendet Datum/Uhrzeit der Quelle; relative zeigt eine Zeitspanne, etwa vor 3 Tagen. Zukünftige Zeitpunkte erscheinen als in 3 Tagen. |
 
-Alle Kombinationen, erlaubten Hüllelemente, Cache-Hinweise und PHP-/Filterbeispiele stehen in der [ausführlichen Anleitung](USER-GUIDE-de.md).
+Alle Kombinationen, erlaubten Hüllelemente, Cache-Hinweise und PHP-/Filterbeispiele stehen in der [ausführlichen Anleitung](USER-GUIDE-de).
 
 ## FAQ
 
@@ -149,7 +149,7 @@ Ja. Es bietet dieselben Shortcode-Funktionen und unterstützt PHP 7.4. Verwende 
 
 Seitencaches speichern die fertig gerenderte Ausgabe. Relative Angaben altern, und die Änderung eines referenzierten Eintrags leert nicht zwingend den Cache der anzeigenden Seite. Leere deren Cache oder nutze die Abhängigkeits-/Ausnahmefunktionen Deines Caches. Absolute Ausgabe bleibt der Standard.
 
-[Vollständige Fragen nach Themen](FAQ-de.md).
+[Vollständige Fragen nach Themen](FAQ-de).
 
 
 ## Änderungsverlauf
@@ -205,7 +205,7 @@ Seitencaches speichern die fertig gerenderte Ausgabe. Relative Angaben altern, u
 
 ## Probleme, Sicherheit und Unterstützung
 
-Normale Probleme gehören in die [Issues](https://github.com/deckerweb/shortcode-item-updated/issues). Sicherheitsdetails bitte vertraulich über **Security → Report a vulnerability** im Repository melden; siehe [Sicherheitsrichtlinie](SECURITY-de.md).
+Normale Probleme gehören in die [Issues](https://github.com/deckerweb/shortcode-item-updated/issues). Sicherheitsdetails bitte vertraulich über **Security → Report a vulnerability** im Repository melden; siehe [Sicherheitsrichtlinie](SECURITY-de).
 
 Unterstütze die Pflege: [Ko-fi](https://ko-fi.com/deckerweb), [Buy Me a Coffee](https://buymeacoffee.com/daveshine), [PayPal](https://paypal.me/deckerweb).
 
@@ -213,6 +213,6 @@ Unterstütze die Pflege: [Ko-fi](https://ko-fi.com/deckerweb), [Buy Me a Coffee]
 
 Copyright © 2015–2026 David Decker – DECKERWEB. GPL-2.0-or-later. Der mitgelieferte deckerweb Updater 2.1.0 und die Library 0.8.1 stammen von David Decker und stehen unter GPL-2.0-or-later. Komponentenquellen: [Updater](https://github.com/deckerweb/deckerweb-updater), [Library](https://github.com/deckerweb/deckerweb-plugin-library). Enthalten sind lokale Komponenten-Assets und Sprachressourcen. Kein Code aus Premium-Plugins wird mitgeliefert.
 
-Der Shortcode baut keine externen Verbindungen auf. Der Updater kontaktiert GitHub für Update-Metadaten und Paketdownloads. Der Online-Katalog der Library ist optional und anfangs ausgeschaltet; Installation und Aktivierung erfordern bewusste Nutzeraktionen. Es gibt keine Telemetrie. Das Snippet baut keine externen Verbindungen auf. Siehe [Daten und Lebenszyklus](DATA-de.md).
+Der Shortcode baut keine externen Verbindungen auf. Der Updater kontaktiert GitHub für Update-Metadaten und Paketdownloads. Der Online-Katalog der Library ist optional und anfangs ausgeschaltet; Installation und Aktivierung erfordern bewusste Nutzeraktionen. Es gibt keine Telemetrie. Das Snippet baut keine externen Verbindungen auf. Siehe [Daten und Lebenszyklus](DATA-de).
 
 Die Grafiken stammen aus der freigegebenen, originären Vektorgestaltung. Die WordPress-Banner verwenden dieselben Elemente wie das GitHub-Banner und beschneiden ausschließlich oben und unten. SVGs enthalten native Formen, Schriftpfade und Farbverläufe, keine Rasterbilder, Filter oder externen Ressourcen. Die PNGs werden direkt aus denselben SVG-Quellen gerendert. Die Schrift Montserrat steht unter SIL Open Font License 1.1; siehe [Schriftlizenz](https://raw.githubusercontent.com/deckerweb/shortcode-item-updated/master/assets/FONT-LICENSE.txt).
