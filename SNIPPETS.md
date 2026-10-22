@@ -1,36 +1,36 @@
 # Standalone snippet installation
 
-[Deutsch](SNIPPETS-de) · [User guide](USER-GUIDE)
+[Deutsch](https://github.com/deckerweb/shortcode-item-updated/wiki/SNIPPETS-de) · [User guide](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE)
 
-The snippet has all version 2.3.0 shortcode features, requires WordPress 6.7 and PHP 7.4, and contains the same shortcode engine as the plugin. It is self-contained. No plugin paths, bundled Library, updater, plugin-row links or translation catalogs are required. The shortcode's German default labels work without a plugin catalog; localized months/durations use WordPress's language resources.
+The snippet has all version 2.3.1 shortcode features, requires WordPress 6.7 and PHP 7.4, and contains the same shortcode engine as the plugin. It is self-contained. No plugin paths, bundled Library, updater, plugin-row links or translation catalogs are required. The shortcode's German default labels work without a plugin catalog; localized months/durations use WordPress's language resources.
 
 Use **one** installation method. Deactivate an older snippet or the installed plugin before enabling this snippet. In an accidental plugin/snippet overlap, the installed plugin takes precedence for the shortcode, but this is not a supported dual installation. An already loaded old class from a different snippet cannot be upgraded within that request.
 
 ## Code Snippets
 
-1. Open **Snippets → Import** and select `shortcode-item-updated-2.3.0.code-snippets.json` from the separate snippet package.
+1. Open **Snippets → Import** and select `shortcode-item-updated-2.3.1.code-snippets.json` from the separate snippet package.
 2. Review the imported PHP snippet. Select **Run snippet everywhere**.
 3. Save and activate. The supplied JSON leaves the snippet inactive for review.
 4. Add `[siu-item-updated post_id="123" show_label="yes"]` to a shortcode-capable page, replacing 123 with a public item's ID.
 
-Manual alternative: create a PHP snippet and paste the entire contents of `shortcode-item-updated-2.3.0-paste.txt`. That file has no opening PHP tag.
+Manual alternative: create a PHP snippet and paste the entire contents of `shortcode-item-updated-2.3.1-paste.txt`. That file has no opening PHP tag.
 
 ## Advanced Scripts (Premium)
 
 Advanced Scripts 2.6.2 accepts the same Code Snippets import:
 
-1. Under **Tools → Advanced Scripts → Import**, select `shortcode-item-updated-2.3.0.code-snippets.json`.
+1. Under **Tools → Advanced Scripts → Import**, select `shortcode-item-updated-2.3.1.code-snippets.json`.
 2. Leave it inactive for review. The importer configures **PHP**, **Everywhere**, and **plugins_loaded** at priority 1.
 3. Review, save and activate.
 
-Manual alternative: create a PHP script and paste the complete `shortcode-item-updated-2.3.0.snippet.php`, **including exactly one opening PHP tag**. Replace any existing `<?php` in the editor rather than duplicating it. Alternatively paste `-paste.txt` below the editor's existing tag. Select **Everywhere**, **plugins_loaded**, priority 1 or 10, with no restrictive conditions. Do not choose the manager's shortcode-only execution: this script registers its own `[siu-item-updated]`.
+Manual alternative: create a PHP script and paste the complete `shortcode-item-updated-2.3.1.snippet.php`, **including exactly one opening PHP tag**. Replace any existing `<?php` in the editor rather than duplicating it. Alternatively paste `-paste.txt` below the editor's existing tag. Select **Everywhere**, **plugins_loaded**, priority 1 or 10, with no restrictive conditions. Do not choose the manager's shortcode-only execution: this script registers its own `[siu-item-updated]`.
 
 The shortcode registers on `init`, or immediately when loaded later. The script must run before content renders. The supplied premium package was used for testing; no premium code is part of this distribution.
 
 ## FluentSnippets
 
 1. Create a new snippet of type **PHP**.
-2. Paste the complete `shortcode-item-updated-2.3.0-paste.txt` body without an opening PHP tag.
+2. Paste the complete `shortcode-item-updated-2.3.1-paste.txt` body without an opening PHP tag.
 3. Select **Run everywhere** and leave conditional execution off.
 4. Save and enable/publish the snippet.
 

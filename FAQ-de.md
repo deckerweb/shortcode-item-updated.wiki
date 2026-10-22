@@ -1,6 +1,6 @@
 # Fragen nach Themen
 
-[English](FAQ) · [Anleitung](USER-GUIDE-de)
+[English](https://github.com/deckerweb/shortcode-item-updated/wiki/FAQ) · [Anleitung](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE-de)
 
 ## Einstieg
 

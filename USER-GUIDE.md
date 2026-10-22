@@ -1,6 +1,6 @@
 # User guide
 
-[Deutsch](USER-GUIDE-de) · [README](Home) · [Parameter table](Home#shortcode-parameters) · [Snippet installation](SNIPPETS)
+[Deutsch](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE-de) · [README](https://github.com/deckerweb/shortcode-item-updated/wiki/Home) · [Parameter table](https://github.com/deckerweb/shortcode-item-updated/wiki/Home#shortcode-parameters) · [Snippet installation](https://github.com/deckerweb/shortcode-item-updated/wiki/SNIPPETS)
 
 ## Start with the source, then choose the display
 
@@ -168,9 +168,13 @@ add_filter( 'siu_filter_shortcode_item_updated', function ( $output, $atts ) {
 
 Trusted filter callbacks must escape any additions appropriately. WordPress's `shortcode_atts_siu-item-updated` filter remains available. Added custom attributes survive through the output filter. The plugin introduces no new custom hook. An unavailable source returns an empty string before final output filtering; the filter does not override source visibility rules.
 
+## Updating from 2.3.0
+
+The plugin now requires PHP 8.1 for the bundled updater. WordPress 6.7 remains the minimum. Existing shortcodes, filters, labels and saved content remain unchanged. No settings migration is needed. The standalone snippet still supports PHP 7.4 and does not include the plugin components.
+
 ## Migration from 2.2.0
 
-- Plugin minimum PHP becomes 8.0; the standalone snippet remains at 7.4. WordPress minimum stays 6.7.
+- Plugin minimum PHP is 8.1; the standalone snippet remains at 7.4. WordPress minimum stays 6.7.
 - Shortcode name, original attributes, CSS class and existing filters remain.
 - `de`/`us` now correctly use the source timestamp instead of today's date.
 - The default label appears correctly when `show_label="yes"`.
@@ -184,4 +188,4 @@ Trusted filter callbacks must escape any additions appropriately. WordPress's `s
 
 Site activation and network activation are supported. Each site's IDs, locale, formats and timezone remain separate. A `post_ids` list never combines sites. The shortcode owns no persistent settings or scheduled tasks.
 
-The installable plugin bundles shared Library data and a GitHub update cache. Deactivation preserves them. Uninstall clears this host's update cache and delegates Library cleanup: another physically installed host, even inactive, protects shared data. For the last host, temporary data is cleaned and Library settings are retained unless its explicit deletion option is enabled. Installed plugins and content are never removed by this cleanup. See [data inventory](DATA).
+The installable plugin bundles shared Library data and a GitHub update cache. Deactivation preserves them. Uninstall clears this host's update cache and delegates Library cleanup: another physically installed host, even inactive, protects shared data. For the last host, temporary data is cleaned and Library settings are retained unless its explicit deletion option is enabled. Installed plugins and content are never removed by this cleanup. See [data inventory](https://github.com/deckerweb/shortcode-item-updated/wiki/DATA).

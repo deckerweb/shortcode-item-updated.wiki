@@ -1,6 +1,6 @@
 # Ausführliche Anleitung
 
-[English](USER-GUIDE) · [Readme](Home-de) · [Parametertabelle](Home-de#shortcode-parameter) · [Snippet-Installation](SNIPPETS-de)
+[English](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE) · [Readme](https://github.com/deckerweb/shortcode-item-updated/wiki/Home-de) · [Parametertabelle](https://github.com/deckerweb/shortcode-item-updated/wiki/Home-de#shortcode-parameter) · [Snippet-Installation](https://github.com/deckerweb/shortcode-item-updated/wiki/SNIPPETS-de)
 
 ## Erst die Quelle wählen, dann die Darstellung
 
@@ -172,7 +172,7 @@ Vertrauenswürdige Filter müssen eigene Ergänzungen passend maskieren. Der Wor
 
 ## Umstellung von 2.2.0
 
-- PHP-Mindestversion des Plugins jetzt 8.0; eigenständiges Snippet weiterhin 7.4. WordPress-Mindestversion bleibt 6.7.
+- PHP-Mindestversion des Plugins jetzt 8.1; eigenständiges Snippet weiterhin 7.4. WordPress-Mindestversion bleibt 6.7.
 - Shortcode-Name, ursprüngliche Attribute, CSS-Klasse und bestehende Filter bleiben erhalten.
 - `de`/`us` verwenden korrekt den Quellzeitpunkt statt des heutigen Datums.
 - Mit `show_label="yes"` erscheint die Standardbeschriftung korrekt.
@@ -186,4 +186,4 @@ Vertrauenswürdige Filter müssen eigene Ergänzungen passend maskieren. Der Wor
 
 Aktivierung je Website und Netzwerkaktivierung werden unterstützt. IDs, Sprache, Formate und Zeitzone bleiben je Website getrennt. `post_ids` verbindet keine Websites. Der Shortcode besitzt keine dauerhaften Einstellungen oder geplanten Aufgaben.
 
-Das installierbare Plugin bringt gemeinsam genutzte Library-Daten und einen GitHub-Updatecache mit. Deaktivierung erhält sie. Deinstallation leert den Cache dieses Hosts und delegiert Library-Cleanup: Ein anderer physisch installierter Host, auch inaktiv, schützt gemeinsame Daten. Beim letzten Host werden temporäre Daten bereinigt; Library-Einstellungen bleiben erhalten, sofern die ausdrückliche Löschoption nicht aktiviert ist. Installierte Plugins und Inhalte werden dabei nie entfernt. Siehe [Dateninventar](DATA-de).
+Das installierbare Plugin bringt gemeinsam genutzte Library-Daten und einen GitHub-Updatecache mit. Deaktivierung erhält sie. Deinstallation leert den Cache dieses Hosts und delegiert Library-Cleanup: Ein anderer physisch installierter Host, auch inaktiv, schützt gemeinsame Daten. Beim letzten Host werden temporäre Daten bereinigt; Library-Einstellungen bleiben erhalten, sofern die ausdrückliche Löschoption nicht aktiviert ist. Installierte Plugins und Inhalte werden dabei nie entfernt. Siehe [Dateninventar](https://github.com/deckerweb/shortcode-item-updated/wiki/DATA-de).

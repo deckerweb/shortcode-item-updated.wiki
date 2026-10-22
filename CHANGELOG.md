@@ -1,6 +1,14 @@
 # Release history
 
-[Deutsch](CHANGELOG-de)
+[Deutsch](https://github.com/deckerweb/shortcode-item-updated/wiki/CHANGELOG-de)
+
+### 2.3.1 — 2026-10-22
+
+- **Improved:** Updated shared plugin installation and update components.
+- **Fixed:** Reliable updater selection when older deckerweb updater copies are loaded first.
+- **Fixed:** Remove current and legacy repository update caches across networks when uninstalling.
+- **Misc:** Bundled deckerweb Updater 2.2.1 and Library 1.1.0.
+- **Misc:** The plugin now requires PHP 8.1. WordPress 6.7 and standalone snippet PHP 7.4 remain supported.
 
 ### 2.3.0 — 2026-10-08
 

@@ -1,6 +1,6 @@
 # FAQ by topic
 
-[Deutsch](FAQ-de) · [User guide](USER-GUIDE)
+[Deutsch](https://github.com/deckerweb/shortcode-item-updated/wiki/FAQ-de) · [User guide](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE)
 
 ## Getting started
 
