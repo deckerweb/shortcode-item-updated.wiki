@@ -1,6 +1,6 @@
 # User guide
 
-[Deutsch](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE-de) · [README](https://github.com/deckerweb/shortcode-item-updated/wiki/Home) · [Parameter table](https://github.com/deckerweb/shortcode-item-updated/wiki/Home#shortcode-parameters) · [Snippet installation](https://github.com/deckerweb/shortcode-item-updated/wiki/SNIPPETS)
+[Deutsch](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE-de) · [README](https://github.com/deckerweb/shortcode-item-updated/wiki/Home) · [Parameter table](https://github.com/deckerweb/shortcode-item-updated/blob/master/README.md#shortcode-parameters) · [Snippet installation](https://github.com/deckerweb/shortcode-item-updated/wiki/SNIPPETS)
 
 ## Start with the source, then choose the display
 

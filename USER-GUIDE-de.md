@@ -1,6 +1,6 @@
 # Ausführliche Anleitung
 
-[English](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE) · [Readme](https://github.com/deckerweb/shortcode-item-updated/wiki/Home-de) · [Parametertabelle](https://github.com/deckerweb/shortcode-item-updated/wiki/Home-de#shortcode-parameter) · [Snippet-Installation](https://github.com/deckerweb/shortcode-item-updated/wiki/SNIPPETS-de)
+[English](https://github.com/deckerweb/shortcode-item-updated/wiki/USER-GUIDE) · [Readme](https://github.com/deckerweb/shortcode-item-updated/wiki/Home-de) · [Parametertabelle](https://github.com/deckerweb/shortcode-item-updated/blob/master/README-de.md#shortcode-parameter) · [Snippet-Installation](https://github.com/deckerweb/shortcode-item-updated/wiki/SNIPPETS-de)
 
 ## Erst die Quelle wählen, dann die Darstellung
 
