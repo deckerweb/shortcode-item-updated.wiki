@@ -2,6 +2,10 @@
 
 [English](https://github.com/deckerweb/shortcode-item-updated/wiki/CHANGELOG)
 
+### 2.3.2 · 2026-11-09
+
+- **Behoben:** deckerweb Library auf 1.3.0 und Updater auf 2.4.0 aktualisiert: normale Updates unabhängig vom Katalog, begrenzte Downloads und strengere Paketprüfung.
+
 ### 2.3.1 — 2026-10-22
 
 - **Verbessert:** Gemeinsame Komponenten für Plugin-Installation und Updates aktualisiert.
